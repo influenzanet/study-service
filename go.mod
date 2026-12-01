@@ -7,7 +7,7 @@ require (
 	github.com/golang/mock v1.6.0
 	github.com/golang/protobuf v1.5.4
 	github.com/influenzanet/go-utils v0.2.13
-	github.com/influenzanet/logging-service v0.2.0
+	github.com/influenzanet/logging-service v0.2.1-staging.6
 	go.mongodb.org/mongo-driver v1.17.9
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.11
@@ -27,7 +27,7 @@ require (
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260622175928-b703f567277d // indirect
 )
 
 godebug default=go1.25
