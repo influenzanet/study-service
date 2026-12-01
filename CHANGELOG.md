@@ -1,5 +1,19 @@
 # Changelog
 
+
+## [v1.9.2] - 2026-11-30
+
+### Changed
+
+- Updated go
+
+## [v1.9.0] - 2026-05-28
+
+### Changed
+
+- Major export optimizations
+
+
 ## [v1.7.3] - 2024-01-12
 
 ### Changed
